@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "id": "1776584639021",
+      "name": "nilesh",
+      "email": "helloworldnilesh@gmail.com",
+      "pass": "123456"
+    },
+    {
+      "id": "1776584768408",
+      "name": "ritesh",
+      "email": "ritesh.rajbhar@ustu.edu.in",
+      "pass": "ritesh"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1776663805372,
+      "userId": "1776584639021",
+      "type": "income",
+      "title": "we'li",
+      "category": "Salary",
+      "amount": 129999,
+      "date": "2026-04-20",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776597385275,
+      "userId": "1776584768408",
+      "type": "expense",
+      "title": "aef",
+      "category": "Subscriptions",
+      "amount": 6077,
+      "date": "2026-04-19",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776585477739,
+      "userId": "1776584639021",
+      "type": "expense",
+      "title": "es",
+      "category": "Subscriptions",
+      "amount": 2344,
+      "date": "2026-04-19",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776584714000,
+      "userId": "1776584639021",
+      "type": "expense",
+      "title": "2",
+      "category": "Shopping",
+      "amount": 123,
+      "date": "2026-04-19",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776584689979,
+      "userId": "1776584639021",
+      "type": "expense",
+      "title": "grocery",
+      "category": "Food & Dining",
+      "amount": 112,
+      "date": "2026-04-19",
+      "note": "",
+      "recurring": false
+    }
+  ],
+  "budgets": [],
+  "goals": []
+}

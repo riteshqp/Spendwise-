@@ -1,0 +1,18 @@
+{
+  "name": "spendwise-backend",
+  "version": "1.0.0",
+  "description": "Simple Spendwise backend API for transactions, budgets, goals, and authentication.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "stop": "for /f \"tokens=5\" %%a in ('netstat -ano ^| findstr :4000') do taskkill /PID %%a /F"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "lowdb": "^5.0.0"
+  }
+}
