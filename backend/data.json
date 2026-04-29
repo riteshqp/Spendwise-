@@ -1,0 +1,130 @@
+{
+  "users": [
+    {
+      "id": "1776584639021",
+      "name": "nilesh",
+      "email": "helloworldnilesh@gmail.com",
+      "pass": "123456"
+    },
+    {
+      "id": "1776584768408",
+      "name": "ritesh",
+      "email": "ritesh.rajbhar@ustu.edu.in",
+      "pass": "ritesh"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1777482341680,
+      "userId": "26b0bc21-728d-47e7-aa3a-2edb108e9885",
+      "type": "expense",
+      "title": "bank",
+      "category": "Subscriptions",
+      "amount": 5000,
+      "date": "2026-04-29",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1777482311705,
+      "userId": "26b0bc21-728d-47e7-aa3a-2edb108e9885",
+      "type": "income",
+      "title": "rent",
+      "category": "Investments",
+      "amount": 10000,
+      "date": "2026-04-29",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1777482289426,
+      "userId": "26b0bc21-728d-47e7-aa3a-2edb108e9885",
+      "type": "expense",
+      "title": "grocery",
+      "category": "Food & Dining",
+      "amount": 3000,
+      "date": "2026-04-29",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1777480559377,
+      "userId": "26b0bc21-728d-47e7-aa3a-2edb108e9885",
+      "type": "income",
+      "title": "internship",
+      "category": "Salary",
+      "amount": 15000,
+      "date": "2026-04-29",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1777480535844,
+      "userId": "26b0bc21-728d-47e7-aa3a-2edb108e9885",
+      "type": "expense",
+      "title": "gg",
+      "category": "Travel",
+      "amount": 1333,
+      "date": "2026-04-29",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776663805372,
+      "userId": "1776584639021",
+      "type": "income",
+      "title": "we'li",
+      "category": "Salary",
+      "amount": 129999,
+      "date": "2026-04-20",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776597385275,
+      "userId": "1776584768408",
+      "type": "expense",
+      "title": "aef",
+      "category": "Subscriptions",
+      "amount": 6077,
+      "date": "2026-04-19",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776585477739,
+      "userId": "1776584639021",
+      "type": "expense",
+      "title": "es",
+      "category": "Subscriptions",
+      "amount": 2344,
+      "date": "2026-04-19",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776584714000,
+      "userId": "1776584639021",
+      "type": "expense",
+      "title": "2",
+      "category": "Shopping",
+      "amount": 123,
+      "date": "2026-04-19",
+      "note": "",
+      "recurring": false
+    },
+    {
+      "id": 1776584689979,
+      "userId": "1776584639021",
+      "type": "expense",
+      "title": "grocery",
+      "category": "Food & Dining",
+      "amount": 112,
+      "date": "2026-04-19",
+      "note": "",
+      "recurring": false
+    }
+  ],
+  "budgets": [],
+  "goals": []
+}
