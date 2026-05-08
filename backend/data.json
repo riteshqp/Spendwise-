@@ -125,6 +125,110 @@
       "recurring": false
     }
   ],
-  "budgets": [],
-  "goals": []
+  "budgets": [
+    {
+      "id": 1,
+      "userId": "1776584768408",
+      "category": "Food & Dining",
+      "amount": 6000,
+      "spent": 0
+    },
+    {
+      "id": 2,
+      "userId": "1776584768408",
+      "category": "Transport",
+      "amount": 3000,
+      "spent": 0
+    },
+    {
+      "id": 3,
+      "userId": "1776584768408",
+      "category": "Entertainment",
+      "amount": 2000,
+      "spent": 0
+    },
+    {
+      "id": 4,
+      "userId": "1776584768408",
+      "category": "Utilities",
+      "amount": 2500,
+      "spent": 0
+    },
+    {
+      "id": 5,
+      "userId": "1776584768408",
+      "category": "Shopping",
+      "amount": 4000,
+      "spent": 0
+    },
+    {
+      "id": 6,
+      "userId": "1776584768408",
+      "category": "Health",
+      "amount": 2000,
+      "spent": 0
+    },
+    {
+      "id": 7,
+      "userId": "1776584639021",
+      "category": "Food & Dining",
+      "amount": 5000,
+      "spent": 0
+    },
+    {
+      "id": 8,
+      "userId": "1776584639021",
+      "category": "Subscriptions",
+      "amount": 1500,
+      "spent": 0
+    },
+    {
+      "id": 9,
+      "userId": "26b0bc21-728d-47e7-aa3a-2edb108e9885",
+      "category": "Food & Dining",
+      "amount": 7000,
+      "spent": 0
+    },
+    {
+      "id": 10,
+      "userId": "26b0bc21-728d-47e7-aa3a-2edb108e9885",
+      "category": "Travel",
+      "amount": 5000,
+      "spent": 0
+    }
+  ],
+  "goals": [
+    {
+      "id": 1,
+      "userId": "1776584768408",
+      "name": "Emergency Fund",
+      "target": 100000,
+      "saved": 42000,
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": 2,
+      "userId": "1776584768408",
+      "name": "Vacation — Goa",
+      "target": 30000,
+      "saved": 18500,
+      "deadline": "2026-06-30"
+    },
+    {
+      "id": 3,
+      "userId": "1776584768408",
+      "name": "New Laptop",
+      "target": 80000,
+      "saved": 25000,
+      "deadline": "2026-09-30"
+    },
+    {
+      "id": 4,
+      "userId": "1776584639021",
+      "name": "House Down Payment",
+      "target": 500000,
+      "saved": 150000,
+      "deadline": "2027-06-30"
+    }
+  ]
 }
